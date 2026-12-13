@@ -531,8 +531,6 @@ local drawstates = {
 
         --lifes
 
-        love.graphics.print(resetablethings.counter,500,10)
-
         local lifetext = ""
 
         for i=1, playertable.lifes do
